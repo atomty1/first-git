@@ -41,7 +41,7 @@
 # 45 - 49 = Fair
 # 40 - 44 = Poor
 # 0 - 39 = Fail
-# Less than 0 or greater than 100 = Out of range
+
 score = int(input("Enter your score: "))
 if(70 <= score and score <= 100):
     print("Excellent")
